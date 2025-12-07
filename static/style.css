@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+.box {
+    background: #f2f2f2;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #444;
+    padding: 8px 12px;
+}

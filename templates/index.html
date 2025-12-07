@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simulasi Euler GDP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Simulasi Pertumbuhan GDP</h2>
+
+<form action="/simulate" method="POST">
+    <label>Pilih Negara:</label><br>
+    <select name="country" required>
+        {% for c in countries %}
+        <option value="{{ c }}">{{ c }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+
+    <label>Pilih Tahun Mulai:</label><br>
+    <select name="start_year" required>
+        {% for y in years %}
+        <option value="{{ y }}">{{ y }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+
+    <label>Pilih Tahun Akhir:</label><br>
+    <select name="end_year" required>
+        {% for y in years %}
+        <option value="{{ y }}">{{ y }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+
+    <button type="submit">Simulasi</button>
+</form>
+
+
+<canvas id="chart" height="120"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>

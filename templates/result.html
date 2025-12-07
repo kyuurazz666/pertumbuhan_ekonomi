@@ -1,0 +1,29 @@
+<h2>Simulasi GDP Negara {{ country }}</h2>
+
+<h3>Grafik Simulasi</h3>
+<img src="data:image/png;base64,{{ graph1 }}" style="width:80%;">
+
+<h3>Grafik Error Absolut</h3>
+<img src="data:image/png;base64,{{ graph2 }}" style="width:80%;">
+
+<h3>Validasi 3 Titik Pertama</h3>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Tahun</th>
+        <th>Euler</th>
+        <th>Eksak</th>
+    </tr>
+    {% for v in validation %}
+    <tr>
+        <td>{{ v.t }}</td>
+        <td>{{ v.G_euler }}</td>
+        <td>{{ v.G_exact }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h3>Rata-rata Error</h3>
+<p>{{ avg_error }}</p>
+
+<br>
+<a href="/">Kembali</a>
